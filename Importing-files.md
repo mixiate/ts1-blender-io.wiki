@@ -3,7 +3,7 @@ If you'd like to import files from The Sims in to Blender you'll first need to e
 
 Save the script as far-extractor.ps1, open powershell and use it like this:
 
-`path/to/far-extractor.ps1 "C:\Program Files (x86)\Maxis\The Sims" "C:\Files\The Sims Extracted"`
+`"path/to/far-extractor.ps1" "C:\Program Files (x86)\Maxis\The Sims" "C:\Files\The Sims Extracted"`
 
 It will make a complete copy of The Sims folder, and will then extract all the far files.
 
