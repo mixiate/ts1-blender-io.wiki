@@ -1,3 +1,6 @@
 Welcome to the ts1-blender-io wiki!
 
-[[Importing Files]]
+*[[Installing the add‐on]]
+*[[Importing Files]]
+*[[Exporting Meshes]]
+*[[Exporting Animations]]
