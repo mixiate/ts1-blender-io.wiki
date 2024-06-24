@@ -10,7 +10,7 @@ You can add animation events on the timeline as pose markers. You will need to e
 
 ![showposemarkers](https://github.com/mixsims/ts1-blender-io/assets/167040362/f9f38489-cd4f-45a9-8704-595b728fdbe6)
 
-Markers should be named in the format of "<bone> <eventname> <eventvalue>". You can have multiple events on one frame by separating them with ;. See the picture above for an example. Markers have a length limit so it is possible to add multiple markers to a frame if you need to. 
+Markers should be named in the format of `<bone> <eventname> <eventvalue>`. You can have multiple events on one frame by separating them with `;`. See the picture above for an example. Markers have a length limit so it is possible to add multiple markers to a frame if you need to. 
 
 You need to push the action down as an nla track. NLA tracks should be named like so:
 
