@@ -6,7 +6,7 @@ You'll need to manually set the action's frame range, and add a "Distance" custo
 
 ![actioneditor](https://github.com/mixsims/ts1-blender-io/assets/167040362/646e8835-ef72-4cd2-a241-638421eb6c12)
 
-You can add animation events on the timeline as pose markers. You will need to enable pose markers in the view menu of the action editor.
+You can add animation events on the timeline as pose markers. You will need to enable pose markers in the marker menu of the action editor.
 
 ![showposemarkers](https://github.com/mixsims/ts1-blender-io/assets/167040362/f9f38489-cd4f-45a9-8704-595b728fdbe6)
 
