@@ -1,7 +1,7 @@
 ## Extracting Files To Import
-If you'd like to import files from The Sims in to Blender you'll first need to extract them from the far files. There are programs like FarOut that can do this but you can extract every far file using this [powershell script](https://gist.github.com/mixiate/54d2e4597fccc1deb4954e12f4232898#file-far-extractor-ps1).
+If you'd like to import files from The Sims in to Blender you'll first need to extract them from the far files. There are programs like FarX that can do this but you can extract every far file using this [powershell script](https://gist.github.com/mixiate/54d2e4597fccc1deb4954e12f4232898#file-far-extractor-ps1).
 
-Save the script as far-extractor.ps1, open powershell and use it like this:
+Save the script as far-extractor.ps1, open powershell and use it like this (You will need to change the paths to the actual path to the script, sims installation and output folder you want):
 
 `& "path/to/far-extractor.ps1" "C:\Program Files (x86)\Maxis\The Sims" "C:\Files\The Sims Extracted"`
 
