@@ -1,6 +1,7 @@
 To export a mesh for The Sims 1 you'll have to make sure it is set up correctly. An easy way to see how is to import a skin from the game.
 
 The addon exports meshes that are in collections. It is possible to have multiple collections exported as one file.
+Make sure that the collections you want to export are in the root Scene Collection folder.
 
 Each mesh in the collection needs to be named like so:
 ```xskin-<collection name>-<bone name>-<mesh name>```
